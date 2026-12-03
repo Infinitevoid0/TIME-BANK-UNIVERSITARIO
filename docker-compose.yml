@@ -34,7 +34,7 @@ services:
       postgres:
         condition: service_healthy
     volumes:
-      - api_uploads:/app/wwwroot/uploads
+      - api_uploads:/app/dados/anexos
 
   frontend:
     build:
